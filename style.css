@@ -119,8 +119,14 @@ h2 { font-size: clamp(32px, 5vw, 52px); line-height: 1.05; letter-spacing: -0.02
 }
 @media (min-width: 900px) { .feature { grid-template-columns: 1.05fr 1fr; } }
 .feature-art {
-  position: relative; min-height: 360px;
-  background: url('./img/phase-hero.webp') center 62% / cover no-repeat;
+  position: relative; min-height: 470px;
+  background: url('./img/phase2-art.webp') center 40% / cover no-repeat;
+}
+/* the PHASE wordmark (2.0) on the night sky above the posts */
+.feature-logo {
+  position: absolute; z-index: 1; top: 26px; left: 50%; transform: translateX(-50%);
+  width: clamp(190px, 46%, 300px); height: auto;
+  filter: drop-shadow(0 8px 22px rgba(0,0,0,0.6));
 }
 .feature-art::after {
   content: ""; position: absolute; inset: 0;
@@ -147,6 +153,7 @@ h2 { font-size: clamp(32px, 5vw, 52px); line-height: 1.05; letter-spacing: -0.02
 .game-head h3 { font-size: clamp(24px, 3vw, 30px); line-height: 1.1; letter-spacing: -0.01em; }
 .game-head .tag { font-size: 14px; color: var(--gold); font-weight: 600; }
 .feature-body p { color: var(--text-2); margin-bottom: 22px; }
+.feature-body p.line { color: var(--text); font-size: clamp(20px, 2.4vw, 24px); font-weight: 700; letter-spacing: -0.01em; margin-bottom: 14px; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 30px; list-style: none; }
 .chips li {
   font-size: 14px; font-weight: 600; color: var(--text);
